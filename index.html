@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Country land</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <div class="topo-header">
+                <button
+                    type="button"
+                    class="menu-saloon-btn"
+                    id="btnMenuSaloon"
+                    aria-expanded="false"
+                    aria-controls="menuSaloon"
+                >
+                    <span class="icone-saloon" aria-hidden="true">☰</span>
+                    <span>MENU</span>
+                </button>
+
+                <div id="nav1" aria-hidden="true">
+                    <nav><a href="#sec1">Historia</a></nav>
+                    <nav><a href="#sec2">Integrantes</a></nav>
+                    <nav><a href="#sec5">Vídeos</a></nav>
+                    <nav><a href="#sec6">Fotos</a></nav>
+                    <nav><a href="#sec7">Links</a></nav>
+                    <nav><a href="#footcontato">Contato</a></nav>
+                </div>
+            </div>
+
+            <nav
+                id="menuSaloon"
+                class="menu-saloon-painel"
+                aria-label="Menu Saloon"
+            >
+                <div class="menu-saloon-folha">
+                    <div class="menu-saloon-topo">
+                        <span>SALOON BOARD</span>
+                        <button
+                            type="button"
+                            id="fecharMenuSaloon"
+                            aria-label="Fechar menu"
+                        >
+                            ✕
+                        </button>
+                    </div>
+                    <a href="#sec1">História</a>
+                    <a href="#sec2">Integrantes</a>
+                    <a href="#sec5">Vídeos</a>
+                    <a href="#sec6">Fotos</a>
+                    <a href="#sec7">Links</a>
+                    <a href="#footcontato">Contato</a>
+                </div>
+            </nav>
+
+            <!-- logo -->
+            <article id="log1"></article>
+        </header>
+        <main>
+            <!-- Sobre nos -->
+            <section id="sec1">
+                <h2>História</h2>
+                <p>
+                    A BANDA COUNTRY LAND FOI CRIADA EM 2016 COM INTUITO DE
+                    <br />
+                    HOMENAGEAR A BANDA CREEDENCE CLEARWATER REVIVAL,<br />
+                    MAS COM A PROPOSTA DE IR ALÉM DO COVER.<br />
+
+                    COM O CRESCIMENTO DE SUA IDENTIDADE ÚNICA, HOJE A <br />
+                    PROPOSTA DA COUNTRY LAND É TRAZER A EXPERIÊNCIA DE <br />
+                    UM SHOW INTERATIVO COM GRANDES CLÁSSICOS DO CREEDENCE,<br />
+                    DIRE STRAITS, LYNYRD SKYNYRD E OUTROS DO SEGMENTO <br />
+                    COUNTRY ROCK, FAZENDO COM QUE O PÚBLICO CONSIGA SE
+                    IDENTIFICAR E INTERAGIR DIRETAMENTE COM A BANDA DE <br />
+                    IGUAL PRA IGUAL. A BANDA TAMBÉM TRAZ CONSIGO SUAS MÚSICAS
+                    AUTORAIS, <br />
+                    QUE SÃO INSPIRADAS NA CULTURA COUNTRY DO SUL E SUDOESTE
+                    <br />
+                    DOS ESTADOS UNIDOS.
+                </p>
+            </section>
+            <!-- foto integrantes 1 e 2 -->
+            <h2>Integrantes</h2>
+            <section id="sec2">
+                <article id="inte1"></article>
+                <article id="inte2"></article>
+            </section>
+            <!-- foto integrantes 3,4 e 5 -->
+
+            <section id="sec3">
+                <article id="inte3"></article>
+                <article id="inte4"></article>
+                <article id="inte5"></article>
+            </section>
+            <!-- foto integrantes 6 e 7 -->
+
+            <section id="sec4">
+                <article id="inte6"></article>
+                <article id="inte7"></article>
+            </section>
+            <!-- video -->
+            <section id="sec5">
+                <h2>Vídeos</h2>
+                <iframe
+                    width="90%"
+                    height="90%"
+                    src="https://www.youtube.com/embed/mjzM8cSn6iw?si=xEsW0aqX6nKgNNWp"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="
+                        accelerometer;
+                        autoplay;
+                        clipboard-write;
+                        encrypted-media;
+                        gyroscope;
+                        picture-in-picture;
+                        web-share;
+                    "
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                ></iframe>
+            </section>
+            <!-- carrocel -->
+            <section id="sec6">
+                <h2>Fotos</h2>
+                <div class="carrossel">
+                    <div class="slides" id="slides">
+                        <img src="imagens/carrosel1.png" alt="Imagem 1" />
+                        <img src="imagens/carrocel2.png" alt="Imagem 2" />
+                        <img src="imagens/carrocel3.png" alt="Imagem 3" />
+                        <img src="imagens/carrocel4.jpg" alt="Imagem 4" />
+                        <img src="imagens/carrocel5.jpg" alt="Imagem 5" />
+                    </div>
+
+                    <button class="btn prev" onclick="mudarSlide(-1)">
+                        &#10094;
+                    </button>
+                    <button class="btn next" onclick="mudarSlide(1)">
+                        &#10095;
+                    </button>
+                </div>
+            </section>
+            <!-- links -->
+            <section id="sec7">
+                <article id="link1">
+                    <h2>Links</h2>
+                </article>
+                <article id="link2">
+                    <a href="" class="linkclasse">FOTOS</a>
+                    <a href="" class="linkclasse">VIDEOS</a>
+                    <a href="" class="linkclasse">ENTREVISTAS</a>
+                    <a href="" class="linkclasse">IDENTIDADE VISUAL</a>
+                    <a href="" class="linkclasse">RIDER TECNICO</a>
+                </article>
+            </section>
+        </main>
+        <footer>
+            <h2>Contato e Redes Sociais</h2>
+            <div id="footcontato">
+                <a class="contato" href="">
+                    <img
+                        class="imgcontatoclasse"
+                        src="imagens/telefone.png "
+                        alt="Imagem 1"
+                    />
+                    Telefone
+                </a>
+                <a class="contato" href="">
+                    <img
+                        class="imgcontatoclasse"
+                        src="imagens/instagran.png"
+                        alt="Imagem 2"
+                    />
+                    Instagram
+                </a>
+                <a class="contato" href="">
+                    <img
+                        class="imgcontatoclasse"
+                        src="imagens/email.png"
+                        alt="Imagem 3"
+                    />
+                    E-mail
+                </a>
+                <a class="contato" href="">
+                    <img
+                        class="imgcontatoclasse"
+                        src="imagens/facebook.png"
+                        alt="Imagem 4"
+                    />
+                    Facebook
+                </a>
+            </div>
+            <div id="footlogo"></div>
+        </footer>
+        <script src="sript.js"></script>
+    </body>
+</html>
